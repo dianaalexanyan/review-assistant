@@ -1,8 +1,8 @@
-![AI drafts, a person decides. Of 24 sample reviews, 8 are approved by the rules and 16 wait for a person](docs/banner-review-assistant.png)
+![Review assistant: AI drafts the reply, a person decides. Of 24 sample reviews, 8 are approved by the rules and 16 wait for a person](docs/banner-review-assistant.png)
 
 # Review assistant: AI drafts, a person decides
 
-[![tests](https://github.com/dianaalexanyan/review-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/dianaalexanyan/review-assistant/actions/workflows/tests.yml) ![Python](docs/badges/python-8a2a6b.svg) ![Claude](docs/badges/claude-8a2a6b.svg) ![SQLite](docs/badges/sqlite-8a2a6b.svg) ![pytest](docs/badges/pytest-8a2a6b.svg)
+[![tests](https://github.com/dianaalexanyan/review-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/dianaalexanyan/review-assistant/actions/workflows/tests.yml) ![Python](docs/badges/python-59636e.svg) ![Claude](docs/badges/claude-59636e.svg) ![SQLite](docs/badges/sqlite-59636e.svg) ![pytest](docs/badges/pytest-59636e.svg)
 
 Claude reads each customer review and drafts a reply in the same language. Fixed rules then check the draft. Simple thank-yous can be approved automatically, and everything else waits for a person.
 
@@ -19,8 +19,8 @@ flowchart LR
     C -->|yes| D[Approved]
     C -->|no| E[A person approves, edits or skips]
     E --> D
-    classDef step fill:#f9cf97,stroke:#8a2a6b,color:#35172f,stroke-width:2px
-    classDef key fill:#8a2a6b,stroke:#8a2a6b,color:#ffffff
+    classDef step fill:#f5f6f7,stroke:#59636e,color:#1f2328,stroke-width:2px
+    classDef key fill:#1f2328,stroke:#8b949e,color:#ffffff
     class A,B,E step
     class C,D key
 ```
