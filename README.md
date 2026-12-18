@@ -19,8 +19,8 @@ flowchart LR
     C -->|yes| D[Approved]
     C -->|no| E[A person approves, edits or skips]
     E --> D
-    classDef step fill:#f5f6f7,stroke:#59636e,color:#1f2328,stroke-width:2px
-    classDef key fill:#1f2328,stroke:#8b949e,color:#ffffff
+    classDef step fill:#161b22,stroke:#6e7681,color:#e6edf3,stroke-width:2px
+    classDef key fill:#e6edf3,stroke:#8b949e,color:#0d1117
     class A,B,E step
     class C,D key
 ```
